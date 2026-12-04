@@ -1005,10 +1005,10 @@ Passage du niveau découverte au travail réel : éditer, transformer, transfér
   - Commande(s) de vérification
   - Piège classique à éviter
 
-- [ ] Page lue / pratiquée
+- [x] Page lue / pratiquée
 
-
-
+- Quiz 3/6
+- 
 #### 70. Télécharger avec curl et wget
 
 - **Lien :** [https://blog.stephane-robert.info/docs/admin-serveurs/linux/exploiter/telecharger-fichiers/](https://blog.stephane-robert.info/docs/admin-serveurs/linux/exploiter/telecharger-fichiers/)
@@ -1018,9 +1018,9 @@ Passage du niveau découverte au travail réel : éditer, transformer, transfér
   - Commande(s) de vérification
   - Piège classique à éviter
 
-- [ ] Page lue / pratiquée
+- [x] Page lue / pratiquée
 
-
+- Quiz 5/6
 
 #### 71. Copier avec SCP
 
