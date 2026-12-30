@@ -1,4 +1,4 @@
-#!bin/bash
+#!/bin/bash
 
 echo "Début du script"
 echo "--------------------------------"
